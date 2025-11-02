@@ -1,0 +1,277 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: white;
+}
+/* 
+Cabeçalho menu 
+*/
+
+* { 
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+
+.side-bar{
+    left: 45%;
+    border: solid 1px;
+    position: fixed;
+    display: block;
+    background: #fdfdfd;
+    height: 100vh;
+    width: 55%;
+    display: none;
+    padding: 15px;
+    transform: right 0.5s ease;
+}
+
+.side-bar select {
+    color: #070707;
+    text-align: center;
+    background-color: rgb(255, 253, 253);
+    padding: 3px;
+    border: solid 1px;
+    border-radius: 15px;
+    margin: 20px;
+    left: 1%;
+    top: 30px;
+    position: relative;
+}
+
+#priv {
+    width: 100px;
+}
+
+.side-bar p {
+    margin-left: 55px;
+    padding: -1px;
+    font-size: 23px;
+}
+
+
+.check-btn {
+    left: 75%;
+    position: absolute;
+    margin: 25px;
+    top: -6px;
+    font-size: 25px;
+    
+}
+
+.check-fechar {
+    top: 20px;
+    margin-left: -140px;
+    position: absolute;   
+}
+
+
+
+#check {
+    float: right;
+    top: 1px;
+    display: none;
+}
+    
+
+#check:checked ~ .side-bar {
+    display: block;
+
+}
+
+#check:checked ~ .check-btn {
+    display: none;
+}
+
+.name {
+    margin-top: 60px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(90deg, #d16805, #fab115, yellow);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 1.8em;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+}
+
+.menu {
+    width: 250px;
+    height: 670px;
+    background-color: #c9670c;
+    position: absolute;
+    display: flex;
+}
+
+.teste {
+    margin-left: 10%;
+    margin-top: 200px;
+}
+
+.fechar {
+    height: 25px;
+    margin-top: 20px;
+    margin-left: 190px;
+}
+
+.search-container {
+    text-align: center;
+    margin: 0.15em;
+}
+
+.search-container input[type="text"] {
+    margin-top: 60px;
+    width: 80%;
+    padding: 0.4em;
+    font-size: 1em;
+    border: 1px solid #f8ad0a;
+    border-radius: 4px;
+}
+
+.categorias {
+    display: flex;
+    justify-content: center;
+    margin: 0.9em 0;
+    color: #c9670c;
+}
+
+.categorias div {
+    padding: 0.5em 1em;
+    cursor: pointer;
+}
+
+.carrosel {
+    width: 90%;
+    margin: auto;
+}
+
+.carrosel img {
+    width: 100%;
+    border-radius: 8px;
+    border: 2px solid #c9670c;
+}
+
+.dots {
+    text-align: center;
+    margin: 0.5em 0;
+}
+
+.dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin: 0 2px;
+    background-color: #0a0202;
+    border-radius: 50%;
+}
+
+.dot.active {
+    background-color: #c9670c;
+}
+
+/*body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}*/
+
+.container {
+  max-width: 400px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #c9670c;
+}
+
+h1 {
+  font-style: italic;
+  font-size: 22px;
+  margin: 0;
+}
+
+.home-icon {
+  text-decoration: none;
+  font-size: 24px;
+}
+
+h2 {
+  font-size: 16px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+form input[type="text"],
+form input[type="file"],
+form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+form textarea {
+  resize: vertical;
+  height: 60px;
+}
+
+button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #c9670c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #005fa3;
+}
+
+.lista-anuncios {
+  background-color: #005fa3;
+}
+
+/*DADOS DE ANUNCIOS DO BD */
+
+.anuncio {
+  margin-left: 20px;
+  width: 350px;
+  height: 500px;
+  border-radius: 40px;
+  background-color: #555;
+  margin-top: 20px;
+
+}
+
+.nome-projeto {
+  text-align: center;
+}

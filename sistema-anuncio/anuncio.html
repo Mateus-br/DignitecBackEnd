@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DIGNITec - Cadastro de Ação Comunitária</title>
+  <link rel="stylesheet" href="anuncio.css" />
+  <link rel="stylesheet" href="anuncio.js">
+</head>
+<body>
+  <div class="container">
+    <header>
+ <header>
+      <h1>DIGNITec</h1>
+      <a href="list.html" class="home-icon">📋 Ver Anúncios</a>
+    </header>
+
+    <h2>CADASTRE SUA AÇÃO COMUNITÁRIA</h2>
+    <p class="subtitle">Divulgue sua ação para toda comunidade e conquiste mais apoio</p>
+
+    <form action="/anuncios" method="post" enctype="multipart/form-data">
+      <label for="nomeProjeto">Nome do projeto</label>
+      <input type="text" id="nomeProjeto" name="nomeProjeto" placeholder="Digite o nome do projeto" />
+
+      <label for="categoria">Categoria</label>
+      <input type="text" id="categoria" name="categoria" placeholder="Ex: Educação, Cultura..." />
+
+      <label for="descricao">Descrição detalhada</label>
+      <textarea id="descricao" name="descricao" placeholder="Descreva o projeto"></textarea>
+
+      <label for="localizacao">Localização</label>
+      <input type="text" id="localizacao" name="localizacao" placeholder="Cidade, bairro..." />
+
+      <label for="contato">Contato</label>
+      <input type="text" id="contato" name="contato" placeholder="Email ou telefone" />
+
+      <label for="imagemCapa">Imagem de capa</label>
+      <input type="file" id="imagemCapa" name="imagemCapa" />
+
+      <button type="submit" value="upload">Cadastrar ação</button>
+    </form>
+  </div>
+
+<script src="anuncio.js"></script>
+
+</body>
+</html>
